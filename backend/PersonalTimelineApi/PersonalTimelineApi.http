@@ -1,0 +1,6 @@
+@PersonalTimelineApi_HostAddress = http://localhost:5104
+
+GET {{PersonalTimelineApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
